@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 - 2026-12-15
 
 - minimal supported version Node.js 22 LTS
 - update dependencies
