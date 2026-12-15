@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- minimal supported version Node.js 22 LTS
+- update dependencies
+
 ## 1.1.1 - 2025-12-27
 
 - update dependencies
